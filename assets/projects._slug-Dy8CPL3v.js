@@ -1,0 +1,1 @@
+import{o as e,t}from"./link-BzNVWkzO.js";var n=e(),r=()=>(0,n.jsxs)(`main`,{className:`section-container missing-project`,children:[(0,n.jsx)(`h1`,{children:`This story couldn’t load.`}),(0,n.jsx)(t,{to:`/`,hash:`work`,children:`Back to selected work`})]});export{r as errorComponent};
